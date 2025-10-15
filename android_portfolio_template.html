@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Android Developer Portfolio — Cherry</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+  <header class="bg-white shadow">
+    <div class="max-w-5xl mx-auto px-6 py-6 flex items-center justify-between">
+      <h1 class="text-2xl font-bold">Cherry — Android Developer</h1>
+      <nav class="space-x-4 text-sm">
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-12">
+    <section class="mb-12">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold mb-4">Android apps that solve real problems</h2>
+          <p class="text-gray-600 mb-6">I build clean, maintainable Android apps using Kotlin, Jetpack libraries, and modern architecture (MVVM, coroutines). Browse my apps, source code, and Play Store listings below.</p>
+          <p class="text-sm text-gray-500">Location: India · Email: your.email@example.com · GitHub: <a href="#" class="text-blue-600">github.com/your-username</a></p>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6">
+          <h3 class="font-semibold mb-2">Featured App</h3>
+          <img src="https://via.placeholder.com/300x550.png?text=App+Screenshot" alt="app" class="w-full rounded mb-4 shadow-sm">
+          <p class="text-gray-600 text-sm">App name • One-liner about the app. Links: <a href="#" class="text-blue-600">Play Store</a> · <a href="#" class="text-blue-600">Source</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="mb-12">
+      <h3 class="text-2xl font-bold mb-4">Projects</h3>
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Project Card Template -->
+        <article class="bg-white p-5 rounded-lg shadow">
+          <h4 class="font-semibold">1. Todo & Tasks (MVVM + Room + Jetpack Compose)</h4>
+          <p class="text-sm text-gray-600 mb-2">Features: Create/edit tasks, local storage with Room, search & filter, reminders (AlarmManager/WorkManager), dark mode.</p>
+          <p class="text-xs text-gray-500">Tech: Kotlin • Jetpack Compose • Room • WorkManager • Coroutines • Hilt</p>
+          <div class="mt-3 text-sm"><a href="#" class="text-blue-600">Source</a> · <a href="#" class="text-blue-600">APK</a> · <a href="#" class="text-blue-600">Play Store</a></div>
+        </article>
+
+        <article class="bg-white p-5 rounded-lg shadow">
+          <h4 class="font-semibold">2. Weather Now (Retrofit + Coroutines)</h4>
+          <p class="text-sm text-gray-600 mb-2">Features: Current weather, 7-day forecast, location & search, caching, offline support.</p>
+          <p class="text-xs text-gray-500">Tech: Kotlin • Retrofit • Gson/Moshi • Jetpack • Room/cache • Location APIs</p>
+          <div class="mt-3 text-sm"><a href="#" class="text-blue-600">Source</a> · <a href="#" class="text-blue-600">APK</a> · <a href="#" class="text-blue-600">Play Store</a></div>
+        </article>
+
+        <article class="bg-white p-5 rounded-lg shadow">
+          <h4 class="font-semibold">3. QuickChat (Firebase realtime chat)</h4>
+          <p class="text-sm text-gray-600 mb-2">Features: Real-time messaging, image upload, authentication, push notifications.</p>
+          <p class="text-xs text-gray-500">Tech: Kotlin • Firebase Auth • Firestore/Realtime DB • Storage • FCM</p>
+          <div class="mt-3 text-sm"><a href="#" class="text-blue-600">Source</a> · <a href="#" class="text-blue-600">APK</a></div>
+        </article>
+
+        <article class="bg-white p-5 rounded-lg shadow">
+          <h4 class="font-semibold">4. Expense Tracker (Charts + Offline)</h4>
+          <p class="text-sm text-gray-600 mb-2">Features: Add expenses/income, charts & reports, category budget alerts, export CSV.</p>
+          <p class="text-xs text-gray-500">Tech: Kotlin • Room • MPAndroidChart or Recharts • Coroutines</p>
+          <div class="mt-3 text-sm"><a href="#" class="text-blue-600">Source</a> · <a href="#" class="text-blue-600">APK</a></div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about" class="mb-12 bg-white p-6 rounded-lg shadow">
+      <h3 class="text-xl font-bold mb-2">About Me</h3>
+      <p class="text-gray-600">Kotlin-first Android developer. Strong fundamentals in algorithms, data structures and mobile architecture. Passionate about UX, performance and building accessible apps.</p>
+      <ul class="mt-3 text-sm text-gray-500">
+        <li>Languages: Kotlin, Java</li>
+        <li>Tools: Android Studio, Git, Firebase, Retrofit, WorkManager</li>
+        <li>Architecture: MVVM, Clean Architecture</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="mb-12">
+      <h3 class="text-xl font-bold mb-2">Contact</h3>
+      <p class="text-gray-600">Email: your.email@example.com · GitHub: <a href="#" class="text-blue-600">github.com/your-username</a></p>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t py-6">
+    <div class="max-w-5xl mx-auto px-6 text-sm text-gray-500">© Cherry • Android Developer</div>
+  </footer>
+</body>
+</html>
